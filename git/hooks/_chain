@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Global hooks run instead of a repo's own .git/hooks, so hand off to those.
+hook="$(basename "$0")"
+local_hook="$(git rev-parse --git-dir)/hooks/$hook"
+[[ -x "$local_hook" ]] && exec "$local_hook" "$@"
+exit 0

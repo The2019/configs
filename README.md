@@ -13,7 +13,7 @@ Catppuccin Mocha.
 | **Claude Code** | theme, keybindings, skills | `~/.claude/` |
 | **pi** | settings, extensions, theme | `~/.pi/agent/` |
 | **opencode** | MCP servers | `~/.config/opencode/opencode.jsonc` |
-| **git / gh** | user, LFS, gh aliases | `~/.gitconfig`, `~/.config/gh/config.yml` |
+| **git / gh** | user, LFS, gh aliases, global hook that strips AI co-author lines | `~/.gitconfig`, `~/.config/gh/config.yml` |
 | **Homebrew** | every formula, cask and cargo tool | `Brewfile` |
 
 ## New Mac
@@ -51,6 +51,14 @@ On another machine: `git pull`, and `./install.sh link` if new files were added.
 | `./install.sh link` | only (re)create the symlinks |
 | `./install.sh brew` | only install the Brewfile |
 | `./install.sh dump` | rewrite the Brewfile from what's installed now |
+
+## No AI co-authors
+
+`git/hooks/commit-msg` is installed globally (`core.hooksPath`). It removes
+`Co-authored-by:` / "Generated with" lines from Claude, Cursor, Copilot,
+opencode, Codex, Gemini, etc. from every commit on this machine; human
+co-authors are kept. A repo's own `.git/hooks` still run. Claude Code's own
+attribution is also turned off in `claude/settings.json`.
 
 ## Not in this repo (on purpose)
 

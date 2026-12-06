@@ -8,3 +8,5 @@
 	email = koppler.theo@gmail.com
 [init]
 	defaultBranch = main
+[core]
+	hooksPath = ~/.config/git/hooks

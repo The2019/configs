@@ -20,6 +20,7 @@ LINKS=(
   "zsh/.zprofile                       :$HOME/.zprofile"
   "zsh/.zshenv                         :$HOME/.zshenv"
   "git/.gitconfig                      :$HOME/.gitconfig"
+  "git/hooks                           :$HOME/.config/git/hooks"
   "starship/starship.toml              :$HOME/.config/starship.toml"
   "ghostty/config                      :$HOME/.config/ghostty/config"
   "zed/settings.json                   :$HOME/.config/zed/settings.json"
