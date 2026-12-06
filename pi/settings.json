@@ -1,0 +1,8 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "anthropic",
+  "defaultModel": "claude-opus-5-5",
+  "theme": "catppuccin-mocha",
+  "fullscreenExitOutput": "resume-hint",
+  "hideThinkingBlock": true
+}

@@ -1,0 +1,112 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "vim_mode": false,
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "cli_default_open_behavior": "existing_window",
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+    "button": false,
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "terminal": {
+    "starts_open": false,
+    "font_family": "JetBrainsMono Nerd Font Mono",
+  },
+  "double_click_in_multibuffer": "select",
+  "languages": {
+    "Rust": {
+      "inlay_hints": {
+        "enabled": true,
+      },
+    },
+  },
+  "project_panel": {
+    "hide_hidden": false,
+    "hide_root": false,
+    "git_status_indicator": false,
+    "indent_size": 20.0,
+    "folder_indicator": "icon",
+    "file_icons": true,
+    "hide_gitignore": false,
+    "dock": "left",
+    "auto_fold_dirs": false,
+  },
+  "minimap": {
+    "show": "always",
+  },
+  "file_types": {
+    "cpp": ["*.cpp"],
+  },
+  "format_on_save": "on",
+  "base_keymap": "Zed",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Base Charmed Icons",
+    "dark": "Base Charmed Icons",
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha",
+  },
+  // Pull the prompt's colors (pink, peach, yellow, sapphire, lavender) into code
+  "theme_overrides": {
+    "Catppuccin Mocha": {
+      "syntax": {
+        "keyword": { "color": "#cba6f7" },
+        "function": { "color": "#74c7ec" },
+        "function.method": { "color": "#74c7ec" },
+        "type": { "color": "#f9e2af" },
+        "constructor": { "color": "#f9e2af" },
+        "tag": { "color": "#f5c2e7" },
+        "attribute": { "color": "#fab387" },
+        "property": { "color": "#b4befe" },
+        "string": { "color": "#a6e3a1" },
+        "number": { "color": "#fab387" },
+        "boolean": { "color": "#fab387" },
+        "constant": { "color": "#fab387" },
+        "operator": { "color": "#89dceb" },
+        "variable.special": { "color": "#f38ba8" },
+        "punctuation": { "color": "#9399b2" },
+        "punctuation.bracket": { "color": "#9399b2" }
+      }
+    }
+  },
+  "edit_predictions": {
+    "provider": "ollama",
+    "mode": "subtle",
+    "ollama": {
+      "api_url": "http://localhost:11434",
+      "model": "qwen2.5-coder:7b-base",
+      "prompt_format": "infer",
+      "max_output_tokens": 512,
+    },
+  },
+  "context_servers": {
+    "solidcraft": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli"
+    }
+  },
+}
